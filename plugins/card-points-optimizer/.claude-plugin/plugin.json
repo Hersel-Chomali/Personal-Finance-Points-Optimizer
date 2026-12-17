@@ -1,0 +1,14 @@
+{
+  "name": "card-points-optimizer",
+  "displayName": "Card Points Optimizer",
+  "description": "Monthly spending reports, a card points comparison, and an annual fee and credits check, from accounts linked in Claude's Personal Finance",
+  "author": {
+    "name": "card-points-optimizer"
+  },
+  "keywords": [
+    "personal-finance",
+    "credit-cards",
+    "points",
+    "spending"
+  ]
+}

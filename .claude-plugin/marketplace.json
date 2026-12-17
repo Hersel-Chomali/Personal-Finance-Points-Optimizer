@@ -1,0 +1,14 @@
+{
+  "name": "card-points",
+  "description": "Spending reports and credit card points tools for Claude",
+  "owner": {
+    "name": "card-points-optimizer"
+  },
+  "plugins": [
+    {
+      "name": "card-points-optimizer",
+      "source": "./plugins/card-points-optimizer",
+      "description": "Monthly spending reports, a card points comparison, and an annual fee and credits check, from accounts linked in Claude's Personal Finance"
+    }
+  ]
+}
