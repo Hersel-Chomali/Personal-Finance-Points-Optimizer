@@ -12,9 +12,11 @@ Ask Claude for "my spending reports" and it runs five reports:
 4. **Card comparison and missed points:** points each card earned, which card would have earned more on each purchase, and a "which card for what" guide.
 5. **Annual fee and credits check:** a checklist of each card's credits (used, partly used or not used) and whether each card paid for its annual fee.
 
+Any purchase it can't clearly categorize, like a Venmo payment or a store that sells many kinds of things, goes on a short "Needs review" list. Reply with the right category and it updates the reports.
+
 It adds charts for each report, and on your first run it offers a monthly reminder timed to a couple of days after your card statements close.
 
-You can also ask for one report on its own, like "which card should I use for dining?" or "did I use my travel credit?"
+You can also ask for one report on its own, like "did I use my travel credit?", or ask which card to use for a purchase, like "which card for dinner?", and get a quick one-line pick.
 
 The skill only reads your data. It never moves money, pays bills or changes accounts.
 
