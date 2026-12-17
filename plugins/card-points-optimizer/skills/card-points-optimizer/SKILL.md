@@ -1,11 +1,11 @@
 ---
 name: card-points-optimizer
-description: Spending reports (month over month, quarter over quarter, year over year), a credit card points comparison, and an annual fee and card credits check, with charts, for accounts linked in Claude's Personal Finance. Use when asked for a spending report, which card to use, points earned or missed, or whether card credits were used.
+description: Spending reports (month over month, quarter over quarter, year over year), a credit card points comparison, an annual fee and card credits check, and a quick which-card answer, with charts, for accounts linked in Claude's Personal Finance. Use when asked for a spending report, which card to use for a purchase, points earned or missed, or whether card credits were used.
 ---
 
 # Card points optimizer
 
-This skill turns a person's linked accounts into five reports. When the user asks for one report, run that one. When they ask for "my reports", "the full report" or don't name one, run all five in the order below.
+This skill turns a person's linked accounts into five reports. When the user asks for one report, run that one. When they ask for "my reports", "the full report" or don't name one, run all five in the order below. When they only ask which card to use for a purchase, give the Quick card pick instead of the reports.
 
 ## Step 1: Gather the data
 - Use the accounts the user has linked in Personal Finance: every credit card and checking account.
@@ -18,6 +18,13 @@ This skill turns a person's linked accounts into five reports. When the user ask
 - Leave out transfers between the user's own accounts and credit card payments. Net refunds against their purchases.
 - Group spending into categories: dining, groceries, travel, gas, transit, streaming, drugstores, shopping, bills and other. Follow how card issuers usually code merchants.
 - Use only full periods. A month, quarter or year still in progress is shown as "to date" and compared with the same number of days in the earlier period.
+- If the user has told you how to categorize a merchant before, use their category.
+
+## Needs review
+- When a transaction doesn't fit clearly in one category (an unclear merchant name, a store that sells many kinds of things, a payment app like Venmo or PayPal), put it in your best-guess category and also list it under "Needs review".
+- Show the list after the reports: date, merchant, amount and your best guess. Keep it to the 10 largest and say how many more there are.
+- Ask the user to reply with any new categories, like "Costco is groceries". Then update every report and chart those transactions touch, and say what changed.
+- Offer once to remember their category choices for next time, and only keep them if they say yes. Keep the merchant and category only, never amounts or dates.
 
 ## Report 1: Month over month
 - Last full month against the month before and against the average of the 3 months before.
@@ -34,7 +41,9 @@ This skill turns a person's linked accounts into five reports. When the user ask
 
 ## Report 4: Card comparison and missed points
 - Look up each card's current earn rates on the issuer's own website. Rates change, so never rely on memory alone. Note the date you checked, and say which rates you assumed if you can't confirm one.
-- Value points at 1 cent each unless the user gives another value.
+- Value points by program, not at one flat rate. For each rewards program, look up on the issuer's own website what its points are worth when redeemed through the best card the user holds in that program (for example, Chase Ultimate Rewards through a Sapphire card), and note the date you checked.
+- If the site doesn't give a clear value, use 1 cent per point and say so.
+- Show the point value used for each program at the top of the report. If the user gives their own value, use theirs.
 - For the last full month, show spend and points earned on each card, side by side.
 - For each purchase, find which card in the user's wallet would have earned the most. Total the points missed, and show the 5 purchases with the biggest gap.
 - End with a short "which card for what" guide and up to 3 changes ranked by points gained per month.
@@ -48,6 +57,16 @@ This skill turns a person's linked accounts into five reports. When the user ask
 - List benefits that transactions can't show, like lounge access, insurance or perks that need activation, under "Can't check from transactions", with a reminder to activate any that need it.
 - Fee value for each card: points earned in the last 12 months times the point value, plus credits actually used, minus the annual fee. Say plainly whether the card paid for itself.
 - If a card didn't pay for itself, say so and leave the decision to the user. Don't suggest canceling or switching cards unless they ask.
+
+## Better card for a purchase
+- In any report, when spending in a category went on a card that earns less than another card the user already holds, add one line under that report: the category, the card used, the card that would earn more, and the points gained per month by switching.
+- Only suggest cards the user holds. This is about which card to pay with, not about opening, canceling or changing card products.
+
+## Quick card pick
+- When the user asks which card to use ("which card for dinner?", "what should I use at Costco?"), answer in one or two lines: the card, its earn rate for that purchase, and the runner-up if it's close.
+- Use the earn rates and point values from Report 4, checked on the issuer's site that day if you haven't already.
+- If the merchant could fall into more than one category, say how the issuer is likely to code it and give the pick for that.
+- Don't run the full reports unless they ask.
 
 ## Charts
 - Add charts when the user asks for them or for the full report. If charts can't be drawn in this chat, use a small table instead and say so once.
