@@ -1,6 +1,6 @@
 ---
 name: card-points-optimizer
-description: Spending reports (month over month, quarter over quarter, year over year), a credit card points comparison, an annual fee and card credits check, and a quick which-card answer, with charts, for accounts linked in Claude's Personal Finance. Use when asked for a spending report, which card to use for a purchase, points earned or missed, or whether card credits were used.
+description: Spending reports (month over month, quarter over quarter, year over year), a credit card points comparison, an annual fee and card credits check, a quick which-card answer and new card recommendations, with charts, for accounts linked in Claude's Personal Finance. Use when asked for a spending report, which card to use for a purchase, points earned or missed, whether card credits were used, or which new card to get.
 ---
 
 # Card points optimizer
@@ -47,7 +47,7 @@ This skill turns a person's linked accounts into five reports. When the user ask
 - For the last full month, show spend and points earned on each card, side by side.
 - For each purchase, find which card in the user's wallet would have earned the most. Total the points missed, and show the 5 purchases with the biggest gap.
 - End with a short "which card for what" guide and up to 3 changes ranked by points gained per month.
-- Suggest a card they don't hold only if they ask. Never push them to apply for credit.
+- For cards they don't hold, follow New card recommendations below. Never apply for credit for them.
 
 ## Report 5: Annual fee and credits check
 - For each card, look up on the issuer's own website its current annual fee and every credit or benefit that has a dollar value, such as a hotel, dining or travel credit. Note the date you checked.
@@ -67,6 +67,16 @@ This skill turns a person's linked accounts into five reports. When the user ask
 - Use the earn rates and point values from Report 4, checked on the issuer's site that day if you haven't already.
 - If the merchant could fall into more than one category, say how the issuer is likely to code it and give the pick for that.
 - Don't run the full reports unless they ask.
+
+## New card recommendations
+- Once per conversation, after you answer a credit card question or run Report 4 or a Quick card pick, ask in one line whether they'd be interested in opening a new card. If they say no, don't ask again in that conversation.
+- If they say yes, ask what they value most (travel points, cash back, a certain airline or hotel, no annual fee, a sign-up bonus), unless they've already said.
+- Approval odds: use a credit score only if their linked data shows one. Otherwise ask for a rough score range (for example, from their bank's free score tool) and how many cards they opened in the last 24 months. Never ask for a Social Security number, never check their credit, and never save their score.
+- Look up current cards on issuers' own websites that day, across issuers, not only the ones they hold. Check each issuer's known approval rules (for example, Chase's limit on cards opened in the last 24 months) and the credit range each card is meant for.
+- Only recommend cards they are likely to be approved for, going by their score range and those rules. If you can't tell, say so.
+- Rank cards by value from their own spending: points or cash back on their actual categories at the point values in Report 4, credits they would really use, the sign-up bonus and whether its spending requirement fits their spending, minus the annual fee. Show first-year value and yearly value after that.
+- Give one top pick and up to 2 alternatives, each with its value in dollars and the main catch.
+- Say plainly that approval is never guaranteed, that applying usually means a hard credit inquiry, and that the choice is theirs. Never apply for them.
 
 ## Charts
 - Add charts when the user asks for them or for the full report. If charts can't be drawn in this chat, use a small table instead and say so once.

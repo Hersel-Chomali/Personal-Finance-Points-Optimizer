@@ -18,6 +18,8 @@ It adds charts for each report, and on your first run it offers a monthly remind
 
 You can also ask for one report on its own, like "did I use my travel credit?", or ask which card to use for a purchase, like "which card for dinner?", and get a quick one-line pick.
 
+If you want a new card, it can recommend one based on your own spending, limited to cards you're likely to be approved for. It never applies for you.
+
 The skill only reads your data. It never moves money, pays bills or changes accounts.
 
 ## What you need
