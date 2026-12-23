@@ -20,6 +20,8 @@ You can also ask for one report on its own, like "did I use my travel credit?", 
 
 If you want a new card, it can recommend one based on your own spending, limited to cards you're likely to be approved for. It never applies for you.
 
+If you want a plan ahead, it can also ask you a few rounds of start-up questions (only what your data can't answer), then build a per-paycheck plan for your goals as an Excel workbook, with a checklist of transfers to automate. Ask for a "monthly check-in" any time to see how you're doing against that plan. This part covers your overall finances, not card choices, and it isn't financial advice.
+
 The skill only reads your data. It never moves money, pays bills or changes accounts.
 
 ## What you need
