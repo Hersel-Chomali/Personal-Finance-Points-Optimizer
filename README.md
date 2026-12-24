@@ -1,8 +1,8 @@
-# Card Points Optimizer and Paycheck Planner
+# Credit Card Optimizer and Budget Planner
 
-Two Claude skills that turn the accounts you've linked in Claude's Personal Finance into spending reports, credit card points advice and a per-paycheck plan. They live in one marketplace, so you can install either one or both.
+Two Claude skills that turn the accounts you've linked in Claude's Personal Finance into spending reports, credit card points advice and a budget plan. They live in one marketplace, so you can install either one or both.
 
-## Card Points Optimizer
+## Credit Card Optimizer
 
 Ask Claude for "my spending reports" and it runs five reports:
 
@@ -20,13 +20,13 @@ It also:
 - Adds charts for each report, and offers a monthly reminder timed to a couple of days after your card statements close.
 - Recommends a new card from your own spending if you want one. It never applies for you.
 
-## Paycheck Planner
+## Budget Planner
 
-Ask Claude to "plan my paychecks" or for a breakdown of your finances. It asks a few rounds of start-up questions (only what your data can't answer), then builds a per-paycheck plan for your goals as an Excel workbook, with a checklist of transfers to automate. Ask for a "monthly check-in" any time to see how you're doing against the plan. It covers your overall finances, not card choices, and it isn't financial advice.
+Ask Claude to "plan my budget" or for a breakdown of your finances. It asks a few rounds of start-up questions (only what your data can't answer), then builds a plan for your goals as an Excel workbook, with a checklist of transfers to automate. Steady earners get a per-paycheck plan. If your income varies (self-employed, 1099, freelance, gig work, commission or tips), it asks roughly what an average month brings in, uses that as the baseline, and builds a monthly plan with an income buffer and a tax set-aside. Ask for a "monthly check-in" any time to see how you're doing against the plan. It covers your overall finances, not card choices, and it isn't financial advice.
 
 ## Using both
 
-If you install both, each one offers the other when it fits: the card optimizer offers to build your plan after your reports, and the planner offers your points report after a check-in. Card choices stay out of the plan.
+If you install both, each one offers the other when it fits: the card optimizer offers to build your budget plan after your reports, and the planner offers your points report after a check-in. Card choices stay out of the plan.
 
 Both skills only read your data. They never move money, pay bills or change accounts.
 
@@ -41,10 +41,12 @@ Both skills only read your data. They never move money, pay bills or change acco
 2. Select **Add > Add marketplace**.
 3. Paste this repository's `owner/repo` name (shown at the top of this page on GitHub) and add it.
 4. Turn on **Sync automatically** so you get updates as they're made.
-5. Add the **Card Points Optimizer** plugin, the **Paycheck Planner** plugin, or both.
+5. Add the **Credit Card Optimizer** plugin, the **Budget Planner** plugin, or both.
 
-Then start a chat and ask: "Run my spending reports" or "Plan my paychecks."
+Then start a chat and ask: "Run my spending reports" or "Plan my budget."
 
 ## Updates
 
 The plugins follow this repository, so with **Sync automatically** on you get each change without reinstalling. You can also select **Check for updates** on a plugin page.
+
+The plugins were renamed in December 2026: Card Points Optimizer is now **Credit Card Optimizer**, and Paycheck Planner is now **Budget Planner**. If you installed the old names, they move to the new ones on your next update.

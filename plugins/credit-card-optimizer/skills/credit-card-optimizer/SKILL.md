@@ -1,9 +1,9 @@
 ---
-name: card-points-optimizer
-description: Spending reports (month over month, quarter over quarter, year over year), a credit card points comparison, an annual fee and card credits check, timed card offers, a quick which-card answer and new card recommendations, with charts, for accounts linked in Claude's Personal Finance. Use when asked for a spending report, which card to use for a purchase, points earned or missed, whether card credits were used, card deals or points boosts ending soon, or which new card to get. Not for budgets or savings plans, which belong to the paycheck-planner skill.
+name: credit-card-optimizer
+description: Spending reports (month over month, quarter over quarter, year over year), a credit card points comparison, an annual fee and card credits check, timed card offers, a quick which-card answer and new card recommendations, with charts, for accounts linked in Claude's Personal Finance. Use when asked for a spending report, which card to use for a purchase, points earned or missed, whether card credits were used, card deals or points boosts ending soon, or which new card to get. Not for budgets or savings plans, which belong to the budget-planner skill.
 ---
 
-# Card points optimizer
+# Credit card optimizer
 
 This skill turns a person's linked accounts into five reports. When the user asks for one report, run that one. When they ask for "my reports", "the full report" or don't name one, run all five in the order below. When they only ask which card to use for a purchase, give the Quick card pick instead of the reports.
 
@@ -97,9 +97,9 @@ This skill turns a person's linked accounts into five reports. When the user ask
 - Keep each category the same color in every chart, label amounts in dollars, and put the main finding in the chart's title.
 - The numbers in a chart must match the numbers in the report.
 
-## Working with the paycheck planner
-- After the reports, if the paycheck-planner skill is also available in this chat, offer once in one line to build or update their paycheck plan from the same spending. Only go ahead on their yes, and then follow that skill.
-- If it isn't available and they ask for a budget or plan, say that the paycheck-planner skill does that and can be added from the same place they got this one.
+## Working with the budget planner
+- After the reports, if the budget-planner skill is also available in this chat, offer once in one line to build or update their budget plan from the same spending. Only go ahead on their yes, and then follow that skill.
+- If it isn't available and they ask for a budget or plan, say that the budget-planner skill does that and can be added from the same place they got this one.
 - Keep card choices and points out of any plan; that skill leaves them out on purpose.
 
 ## Output

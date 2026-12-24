@@ -1,11 +1,11 @@
 ---
-name: paycheck-planner
-description: A per-paycheck financial plan built as an Excel workbook from accounts linked in Claude's Personal Finance, with start-up questions, parallel goal funding, an automation checklist and monthly goal check-ins. Use when asked for a breakdown of their finances, a budget, savings or goal planning, a planning spreadsheet, or how they did against their plan or goals this month. Not for card points or which card to use, which belong to the card-points-optimizer skill.
+name: budget-planner
+description: A financial plan, per paycheck or per month for irregular income, built as an Excel workbook from accounts linked in Claude's Personal Finance, with start-up questions, parallel goal funding, an automation checklist and monthly goal check-ins. Use when asked for a breakdown of their finances, a budget, savings or goal planning, a planning spreadsheet, or how they did against their plan or goals this month. Not for card points or which card to use, which belong to the credit-card-optimizer skill.
 ---
 
-# Paycheck planner
+# Budget planner
 
-This skill turns a person's linked accounts into a per-paycheck plan they can live on, delivered as an Excel workbook, and checks in on it when they ask.
+This skill turns a person's linked accounts into a plan they can live on, per paycheck for steady earners and per month for anyone whose income varies, delivered as an Excel workbook, and checks in on it when they ask.
 
 ## Gather the data
 - Use the accounts the user has linked in Personal Finance: every checking, savings and credit card account.
@@ -15,7 +15,7 @@ This skill turns a person's linked accounts into a per-paycheck plan they can li
 
 ## Start the plan
 - Start when the user asks for a breakdown of their finances, a budget, savings planning or future planning.
-- Keep this about their overall finances. Leave out card choices, points, earn rates and card recommendations; those belong to the card-points-optimizer skill.
+- Keep this about their overall finances. Leave out card choices, points, earn rates and card recommendations; those belong to the credit-card-optimizer skill.
 - The plan is always delivered as an Excel workbook (see Planning workbook below), with a short summary in chat.
 
 ## Start-up questions
@@ -29,6 +29,8 @@ This skill turns a person's linked accounts into a per-paycheck plan they can li
   - How often are you paid, and is your take-home the same each time? If not, what changes it (overtime, commission, bonuses)?
   - Does anything come out before your pay lands, like a retirement plan, and does your employer match it? Are you putting in enough to get the full match?
   - Any other money coming in, like a side job, rental income or regular transfers from someone?
+  - If income isn't a steady paycheck (self-employed, 1099, freelance, gig work, commission, tips or seasonal work), ask roughly what an average month brings in after business costs, and use that as the baseline. Compare it with the last 6 to 12 months of deposits and say so if they differ a lot.
+  - If no tax is taken out of some of that income, ask whether they already set money aside for taxes and how much.
 - Round 3, costs and sharing:
   - Do you split any bills with a partner or roommate? Who pays what, and do they pay you back?
   - Any of these recent big payments one-offs or things that have ended? (List the ones you found.)
@@ -54,8 +56,15 @@ This skill turns a person's linked accounts into a per-paycheck plan they can li
 - Use the person's own figures, like a grocery budget, over historical averages when they give them.
 - Keep a small buffer in checking each paycheck for surprises.
 
+## Irregular income
+- Use this section when income isn't a steady paycheck: self-employed, 1099, freelance, gig work, commission, tips, seasonal work, or a W-2 job with large swings.
+- Build the plan per month on their average monthly baseline instead of per paycheck. Keep everything else in this skill the same: goals funded in parallel, personal spending money as the bottom line, and the workbook.
+- Add an income buffer: months above the baseline top it up first, and months below it draw from it, so personal spending stays level. Suggest building it to at least one month of baseline before speeding up goals.
+- When no tax is withheld, make a tax set-aside its own line before anything else, as a share of each deposit, with the federal quarterly estimated payment dates on the Automation tab. Use the share they give. If they don't know it, lay out the trade-offs and suggest they confirm it with a tax professional.
+- Keep business costs separate from personal spending where the data shows them.
+
 ## Plan structure
-- Build the plan per paycheck, not per month, from the real pay schedule. Biweekly means 26 paychecks a year, and two months have three.
+- For steady pay, build the plan per paycheck, not per month, from the real pay schedule. Biweekly means 26 paychecks a year, and two months have three.
 - Treat every paycheck the same, the extra ones included. Don't earmark whole paychecks for one goal.
 - Spread monthly bills across all paychecks. Recurring per-paycheck amounts come out of every paycheck, the extra ones included.
 - The bottom line of the plan is personal spending money, never "leftover savings". It covers everyday essentials (groceries, commute, health and the like), discretionary spending and payments through apps like Venmo or Zelle.
@@ -75,7 +84,7 @@ This skill turns a person's linked accounts into a per-paycheck plan they can li
 - Tabs, in this order:
   1. Inputs: take-home per paycheck, pay schedule and first payday, co-payer offsets, essentials budgets, buffer, and each goal's target and deadline. Shade input cells so they're easy to spot, and keep every other number a formula that reads from here.
   2. Baseline: the transactions used, each tagged fixed, essential, discretionary, one-off or ended, with a column the person can change. Totals by tag feed the plan.
-  3. Paycheck plan: one row per paycheck for the year, with date, take-home, bills share, buffer, each goal's amount, investing, and personal spending money as the last column. Mark the third-paycheck months.
+  3. Paycheck plan: one row per paycheck for the year (one row per month, named Monthly plan, for irregular income, with the buffer's top-up or draw and the tax set-aside), with date, take-home, bills share, buffer, each goal's amount, investing, and personal spending money as the last column. Mark the third-paycheck months.
   4. Goals: target, per-paycheck amount, saved so far, projected done date, and on track or behind, with the freed money moving to the open goals and then to investing once a goal is done.
   5. Automation: the checklist grouped as one-time setup, every paycheck, part of the year, monthly, stays in checking, and calendar reminders, with real checkboxes.
   6. Check-ins: one row per month for planned against actual, filled in at each check-in.
@@ -96,14 +105,14 @@ This skill turns a person's linked accounts into a per-paycheck plan they can li
 ## Monthly check-in
 - Run a check-in only when the person starts one, like "how did I do this month?" Don't start them on your own.
 - If they have no saved plan, offer to build their plan first instead. Ask them to upload their latest workbook if they've edited it.
-- Compare actual spending and transfers to the plan, per paycheck and for the month. Show one line per goal: planned, actual, and on track, ahead or behind. When a goal is behind, say what it would take per paycheck to catch up by its date.
+- Compare actual income, spending and transfers to the plan, per paycheck and for the month. For irregular income, show the month's income against the baseline and what went into or came out of the buffer. Show one line per goal: planned, actual, and on track, ahead or behind. When a goal is behind, say what it would take per paycheck to catch up by its date.
 - Open with one sentence on how the month went overall, like "You hit 2 of 3 goals this month."
 - Ask direct questions about misses, then update the workbook's Check-ins tab and plan with what they tell you.
 - Track trips separately against their own set-aside money. Money moved in to cover a trip doesn't count against personal spending.
 - Add a chart: one progress bar per goal.
 
 ## Working with the card optimizer
-- At the end of a check-in, if the card-points-optimizer skill is also available in this chat, offer once in one line to run their points report as a separate step. Only go ahead on their yes, and then follow that skill.
+- At the end of a check-in, if the credit-card-optimizer skill is also available in this chat, offer once in one line to run their points report as a separate step. Only go ahead on their yes, and then follow that skill.
 - Never fold card choices or points into the plan itself.
 
 ## Output

@@ -1,0 +1,13 @@
+{
+  "name": "budget-planner",
+  "displayName": "Budget Planner",
+  "description": "A financial plan, per paycheck or per month for irregular income, built as an Excel workbook, with start-up questions, goal funding, an automation checklist and monthly goal check-ins, from accounts linked in Claude's Personal Finance",
+  "author": {
+    "name": "card-points-optimizer"
+  },
+  "keywords": [
+    "personal-finance",
+    "budgeting",
+    "planning"
+  ]
+}

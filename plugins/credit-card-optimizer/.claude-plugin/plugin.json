@@ -1,6 +1,6 @@
 {
-  "name": "card-points-optimizer",
-  "displayName": "Card Points Optimizer",
+  "name": "credit-card-optimizer",
+  "displayName": "Credit Card Optimizer",
   "description": "Spending reports, a card points comparison, an annual fee and credits check, timed card offers and quick card picks, from accounts linked in Claude's Personal Finance",
   "author": {
     "name": "card-points-optimizer"
