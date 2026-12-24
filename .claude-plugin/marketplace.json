@@ -1,6 +1,6 @@
 {
   "name": "card-points",
-  "description": "Spending reports and credit card points tools for Claude",
+  "description": "Spending, credit card points and paycheck planning tools for Claude",
   "owner": {
     "name": "card-points-optimizer"
   },
@@ -8,7 +8,12 @@
     {
       "name": "card-points-optimizer",
       "source": "./plugins/card-points-optimizer",
-      "description": "Monthly spending reports, a card points comparison, and an annual fee and credits check, from accounts linked in Claude's Personal Finance"
+      "description": "Spending reports, a card points comparison, an annual fee and credits check, timed card offers and quick card picks, from accounts linked in Claude's Personal Finance"
+    },
+    {
+      "name": "paycheck-planner",
+      "source": "./plugins/paycheck-planner",
+      "description": "A per-paycheck plan built as an Excel workbook, with start-up questions, goal funding, an automation checklist and monthly goal check-ins, from accounts linked in Claude's Personal Finance"
     }
   ]
 }
