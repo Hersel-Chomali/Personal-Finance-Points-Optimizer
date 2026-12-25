@@ -1,0 +1,8 @@
+# Only needed if you deploy from a terminal with Wrangler instead of the Cloudflare dashboard.
+name = "skill-feedback"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "FEEDBACK"
+id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"
