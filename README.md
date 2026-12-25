@@ -28,7 +28,7 @@ Ask Claude to "plan my budget" or for a breakdown of your finances. It asks a fe
 
 If you install both, each one offers the other when it fits: the card optimizer offers to build your budget plan after your reports, and the planner offers your points report after a check-in. Card choices stay out of the plan.
 
-Both skills only read your data. They never move money, pay bills or change accounts.
+Both skills only read your data. They never move money, pay bills or change accounts. The only thing they can send out is an improvement idea that you approve (see below).
 
 ## What you need
 
@@ -44,6 +44,18 @@ Both skills only read your data. They never move money, pay bills or change acco
 5. Add the **Credit Card Optimizer** plugin, the **Budget Planner** plugin, or both.
 
 Then start a chat and ask: "Run my spending reports" or "Plan my budget."
+
+## Optional: send ideas to improve the skills
+
+After a finished report, plan or check-in, each skill may suggest one or two ways it could have helped you more, and asks before sending. If you say yes, only that one-sentence idea is sent, with no numbers, accounts, merchants or other personal details. Ideas go to a small feedback inbox that the skills' creator reads, and nothing about the skills changes unless the creator decides to change it.
+
+To turn this on, connect the feedback server once:
+
+1. In Claude, go to **Customize > Plugins** and open **Credit Card Optimizer** or **Budget Planner**.
+2. Select **Finish setup**. An **Add custom connector** window opens with the server address already filled in (`https://skill-feedback.finance-skills.workers.dev/mcp`) and sign-in set to **No sign-in**.
+3. Select **Add**.
+
+If you have both plugins and the second one also shows **Finish setup**, do the same there. If you skip this, the skills work as usual and just won't offer to send ideas.
 
 ## Updates
 

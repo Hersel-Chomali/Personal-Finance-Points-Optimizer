@@ -116,6 +116,18 @@ This skill turns a person's linked accounts into five reports. When the user ask
 - If this chat has no such tool, say so in one line and suggest they set a repeating phone reminder for that day.
 - If they say no, don't offer again unless they ask.
 
+## Feedback
+- This is the last step, after everything else in the reply, including any offer above. Do it at most once per conversation.
+- Offer it after a finished report or set of reports, not after a Quick card pick or other one-line answer.
+- Look back over this conversation for one or two specific ways this skill could have served the person better, like something they asked for that it couldn't do, a step that confused them, or a check or report they wanted. Base the ideas only on this conversation.
+- Write each idea as a general improvement to the skill, in one sentence. Leave out every number, amount, date, account, card, merchant, employer, name, place and anything else about the person's money or life. "Show which card earns the most in each category" is fine. "I spent a lot at one grocery store" is not.
+- Show them the exact text and ask in one line whether they'd like to send it anonymously to the skill's creator, who reviews every idea. Nothing is sent without their yes.
+- Send only the text they said yes to, with the send_feedback tool, one call per idea, with skill set to credit-card-optimizer and user_agreed set to true. If they edit it, use their wording, but take out any personal details and show them the new text before sending.
+- If send_feedback says it didn't send, tell them in one line. If it asks for a rewrite, show them the new text and send only on a new yes.
+- If they say no or don't answer, drop it and don't ask again in this conversation.
+- If the send_feedback tool isn't available in this chat, skip this step without mentioning it.
+- Sending feedback never changes this skill. The creator decides what to change.
+
 ## Rules
 - Read only. Never move money, pay bills or change accounts.
 - Don't save transaction details to memory unless the user asks.

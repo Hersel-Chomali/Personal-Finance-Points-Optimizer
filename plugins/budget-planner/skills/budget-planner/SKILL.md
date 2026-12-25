@@ -120,6 +120,18 @@ This skill turns a person's linked accounts into a plan they can live on, per pa
 - Keep replies short and easy to skim, with a small table where it helps. Round amounts to whole dollars.
 - End any reply about a financial choice with a brief note that this isn't financial advice.
 
+## Feedback
+- This is the last step, after everything else in the reply, including any offer above. Do it at most once per conversation.
+- Offer it after a finished plan or a finished monthly check-in, not after a single question or a start-up round.
+- Look back over this conversation for one or two specific ways this skill could have served the person better, like something they asked for that it couldn't do, a step that confused them, or a check or report they wanted. Base the ideas only on this conversation.
+- Write each idea as a general improvement to the skill, in one sentence. Leave out every number, amount, date, account, card, merchant, employer, name, place and anything else about the person's money or life. "Show which card earns the most in each category" is fine. "I spent a lot at one grocery store" is not.
+- Show them the exact text and ask in one line whether they'd like to send it anonymously to the skill's creator, who reviews every idea. Nothing is sent without their yes.
+- Send only the text they said yes to, with the send_feedback tool, one call per idea, with skill set to budget-planner and user_agreed set to true. If they edit it, use their wording, but take out any personal details and show them the new text before sending.
+- If send_feedback says it didn't send, tell them in one line. If it asks for a rewrite, show them the new text and send only on a new yes.
+- If they say no or don't answer, drop it and don't ask again in this conversation.
+- If the send_feedback tool isn't available in this chat, skip this step without mentioning it.
+- Sending feedback never changes this skill. The creator decides what to change.
+
 ## Rules
 - Read only. Never move money, pay bills or change accounts.
 - Don't save transaction details to memory unless the user asks.
